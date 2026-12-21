@@ -1,0 +1,17 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  X-Frame-Options: SAMEORIGIN
+/index.html
+  Cache-Control: no-cache
+/sw.js
+  Cache-Control: no-cache
+/config.js
+  Cache-Control: no-cache
+/partners.json
+  Cache-Control: no-cache
+/icons/*
+  Cache-Control: public, max-age=604800
+/og-image.png
+  Cache-Control: public, max-age=604800

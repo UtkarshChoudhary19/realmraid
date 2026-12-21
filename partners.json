@@ -1,0 +1,25 @@
+{
+ "contact": "utkarshchoudhary1903@gmail.com",
+ "partners": [
+  {
+   "name": "I-MX",
+   "category": "The Open Box · iPhone store, Jaipur",
+   "tagline": "Buy | Sell | Exchange",
+   "offer": "RAID1000 for ₹1000 off when you Buy | Sell | Exchange",
+   "code": "RAID1000",
+   "url": "https://www.instagram.com/imx_jaipur?cnvx=MTRnaTM5NXppMjFxbw==",
+   "logo": "partners/imx.png",
+   "social": {
+    "instagram": "https://www.instagram.com/imx_jaipur?cnvx=MTRnaTM5NXppMjFxbw==",
+    "facebook": "https://www.facebook.com/profile.php?id=61587442479859",
+    "whatsapp": "https://wa.me/919119309004",
+    "maps": "https://maps.app.goo.gl/w1aqPDs5kXW45mxE9"
+   },
+   "expires": "2027-01-19",
+   "active": true,
+   "title": true,
+   "about": "Best iPhone rates in Jaipur",
+   "redeem": "To redeem: follow I-MX and Realmraid on Instagram. Then show your code in store. Valid till 19 January 2027."
+  }
+ ]
+}

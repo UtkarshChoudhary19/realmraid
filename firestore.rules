@@ -1,0 +1,19 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // One save document per player, readable and writable only by that player.
+    match /saves/{uid} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['v', 'name', 'av', 'blob', 'updated', 'snaps'])
+        && request.resource.data.blob is string
+        && request.resource.data.blob.size() < 200000
+        && request.resource.data.name is string
+        && request.resource.data.name.size() <= 14
+        && request.resource.data.updated is number
+        && (!('snaps' in request.resource.data) || (request.resource.data.snaps is list && request.resource.data.snaps.size() <= 3));
+    }
+    // Everything else is closed.
+    match /{document=**} { allow read, write: if false; }
+  }
+}

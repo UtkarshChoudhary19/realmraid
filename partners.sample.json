@@ -1,0 +1,17 @@
+{
+  "contact": "you@example.com",
+  "partners": [
+    {
+      "name": "Example Jewellers",
+      "category": "Jewellery",
+      "tagline": "Handmade silver and gold",
+      "offer": "10% off with code REALM",
+      "url": "https://example.com",
+      "logo": "partners/example-jewellers.png",
+      "title": true,
+      "social": {"instagram": "https://instagram.com/example", "facebook": "https://facebook.com/example", "youtube": "https://youtube.com/@example", "whatsapp": "https://wa.me/910000000000"},
+      "expires": "2027-03-31",
+      "active": true
+    }
+  ]
+}
